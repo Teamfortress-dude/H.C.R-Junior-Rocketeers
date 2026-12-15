@@ -70,7 +70,7 @@ This is a simple launch pad for the small rockets. It consists of a 10 cm steel 
 
 1. Print the base.
 
-2. Drill a 1 cm hole in the center of the 10 cm steel plate.
+2. Drill a 7 mm hole in the center of the 10 cm steel plate.
 
 3. Glue the plate into the base.
 
@@ -78,4 +78,4 @@ This is a simple launch pad for the small rockets. It consists of a 10 cm steel 
 
 5. Glue the rod into the hole on the base.
 
-<img width="452" height="700" alt="Screenshot 2026-12-14 210707" src="https://github.com/user-attachments/assets/4988efba-73c4-48e9-a713-af25aab619aa" />
+<img width="581" height="839" alt="image" src="https://github.com/user-attachments/assets/6043dcb6-ad32-48c6-ac5f-cae6962cf0fe" />
