@@ -45,6 +45,8 @@ This is a small D-Class KNSB rocket motor. These steps are generalizations and I
 
 <img width="455" height="809" alt="Screenshot 2026-12-13 232937" src="https://github.com/user-attachments/assets/ee7f7f5f-2c8e-4ca3-a99c-0847572acd3a" />
 
+<img width="675" height="456" alt="image" src="https://github.com/user-attachments/assets/4a042fbb-79f4-4cba-9c54-bfc0f231df95" />
+
 # TestRocket-1
 This rocket is simply used to give an example to the students. All assembly is made with a 3D printer. Simply slide the upper fuselage with the lower fuselage once you have already screwed in the HermitCrabMini-1. Afterwards, you can place the LarperMini-1 into the aft section. One thing you need to be careful with though is the infill settings in your slicer to ensure mass balance is the same. The .ork file is also attached above so you can confirm mass balance.
 
