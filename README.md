@@ -47,10 +47,14 @@ This is a small D-Class KNSB rocket motor. These steps are generalizations and I
 
 <img width="675" height="456" alt="image" src="https://github.com/user-attachments/assets/4a042fbb-79f4-4cba-9c54-bfc0f231df95" />
 
+https://cad.onshape.com/documents/751e007568aaf6fac1d67eee/w/1f4472072fc4b520ac2ab36e/e/c9b54c14934bbaa270875515?renderMode=0&uiState=6b2208a0e4c147d2c8435bef
+
 # TestRocket-1
-This rocket is simply used to give an example to the students. All assembly is made with a 3D printer. Simply slide the upper fuselage with the lower fuselage once you have already screwed in the HermitCrabMini-1. Afterwards, you can place the LarperMini-1 into the aft section. One thing you need to be careful with though is the infill settings in your slicer to ensure mass balance is the same. The .ork file is also attached above so you can confirm mass balance.
+This rocket is simply used to give an example to the students. All assembly is made with a 3D printer. Simply slide the upper fuselage with the lower fuselage once you have already screwed in the HermitCrabMini-1. Afterwards, you can place the LarperMini-1 into the aft section. One thing you need to be careful with though, is the infill settings in your slicer to ensure mass balance is the same. One thing you need to do though is to glue the pushing pad to the bottom of the upper stage as shown in the OnShape render. The .ork file is also attached above so you can confirm mass balance.
 
 <img width="533" height="836" alt="image" src="https://github.com/user-attachments/assets/ee6eb794-7a41-416e-acef-3a633e891b7c" />
+
+https://cad.onshape.com/documents/b5088c8550ff67ade04b80e0/w/25130cd9270daeb7410a6634/e/84f49b965e877d3000ec96a6?renderMode=0&uiState=6b2208d9b34b1c3336aab157
 
 # Igniter
 This is a very simple igniter which uses a generic 12v DC relay with a built-in 433 Hz receiver and key fob. A 3s LiPo powers the relay and also acts as the primary electrical charge to heat up the nichrome wire. To make an igniter for this:
@@ -81,6 +85,8 @@ This is a simple launch pad for the small rockets. It consists of a 10 cm steel 
 5. Glue the rod into the hole on the base.
 
 <img width="581" height="839" alt="image" src="https://github.com/user-attachments/assets/6043dcb6-ad32-48c6-ac5f-cae6962cf0fe" />
+
+https://cad.onshape.com/documents/7d3ed96ce13db2927b87cf2d/w/b5b4f8b39a99cedd731c4d02/e/b92d46e8540510e243fba89b?renderMode=0&leftPanel=false&uiState=6b2208f9700c2fdf4f1ae165
 
 # BOM
 
